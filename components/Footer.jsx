@@ -12,12 +12,9 @@ export default function Footer() {
           <div className="footer-col">
             <div className="footer-logo-block">
               <img
-                src="/images/logo-white.svg"
+                src="/images/logo-white.png"
                 alt="Al Marfa Property Development"
                 className="footer-logo"
-                onError={(e) => {
-                  e.currentTarget.src = '/images/logo-white.png';
-                }}
               />
             </div>
             <p>
