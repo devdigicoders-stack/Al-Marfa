@@ -1875,9 +1875,9 @@ textarea.form-control {
 }
 
 .footer-col .footer-logo {
-    height: 84px;
+    height: 130px;
     width: auto;
-    max-width: 190px;
+    max-width: 280px;
     background: transparent !important;
     padding: 0 !important;
     border: none !important;
@@ -2366,5 +2366,11 @@ textarea.form-control {
         width: 42px;
         height: 42px;
         font-size: 18px;
+    }
+
+    /* Footer Logo Mobile Sizing */
+    .footer-col .footer-logo {
+        height: 105px;
+        max-width: 220px;
     }
 }
