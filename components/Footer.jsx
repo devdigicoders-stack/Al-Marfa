@@ -11,14 +11,12 @@ export default function Footer() {
           {/* Col 1: About & Logo */}
           <div className="footer-col">
             <div className="footer-logo-block">
-              <img
-                src="/images/logo-white.svg"
-                alt="Al Marfa Property Development"
-                className="footer-logo"
-                onError={(e) => {
-                  e.currentTarget.src = '/images/logo-white.png';
-                }}
-              />
+              <div className="footer-logo-card">
+                <img
+                  src="/images/logo.png"
+                  alt="Al Marfa Property Development"
+                />
+              </div>
             </div>
             <p>
               Al Marfa Property Development W.L.L. is a Doha-based critical services company built on the premise that facilities should feel effortless. Combining European discipline with South Asian resilience.
