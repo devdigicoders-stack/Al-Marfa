@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 380" width="100%" height="100%">
+  <!-- Al Marfa Logo Vector Light/White Mode -->
+  <defs>
+    <linearGradient id="greenWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#80c648"/>
+      <stop offset="100%" stop-color="#55962b"/>
+    </linearGradient>
+    <linearGradient id="greenWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9de460"/>
+      <stop offset="100%" stop-color="#6ba63c"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(10, 15)">
+    <!-- Left House (White) -->
+    <rect x="85" y="115" width="11" height="110" fill="#ffffff" rx="2" />
+    <path d="M 68 128 L 140 60 L 212 128" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 112 188 L 112 125 A 28 28 0 0 1 168 125 L 168 188 Z" fill="none" stroke="#ffffff" stroke-width="6.5"/>
+    <path d="M 118 126 A 22 22 0 0 1 162 126" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <rect x="117" y="138" width="19" height="20" rx="3" fill="none" stroke="#ffffff" stroke-width="4.5"/>
+    <rect x="144" y="138" width="19" height="20" rx="3" fill="none" stroke="#ffffff" stroke-width="4.5"/>
+    <rect x="117" y="164" width="19" height="20" rx="3" fill="none" stroke="#ffffff" stroke-width="4.5"/>
+    <rect x="144" y="164" width="19" height="20" rx="3" fill="none" stroke="#ffffff" stroke-width="4.5"/>
+    <rect x="106" y="191" width="68" height="6.5" rx="3" fill="#ffffff"/>
+
+    <!-- Right House (Red) -->
+    <path d="M 180 148 L 255 85 L 330 148" fill="none" stroke="#e63946" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="314" y="135" width="10" height="98" fill="#e63946" rx="2" />
+    <path d="M 227 206 L 227 150 A 28 28 0 0 1 283 150 L 283 206 Z" fill="none" stroke="#e63946" stroke-width="6.5"/>
+    <path d="M 233 151 A 22 22 0 0 1 277 151" fill="none" stroke="#e63946" stroke-width="3"/>
+    <rect x="232" y="163" width="19" height="17" rx="3" fill="none" stroke="#e63946" stroke-width="4.5"/>
+    <rect x="259" y="163" width="19" height="17" rx="3" fill="none" stroke="#e63946" stroke-width="4.5"/>
+    <rect x="232" y="186" width="19" height="17" rx="3" fill="none" stroke="#e63946" stroke-width="4.5"/>
+    <rect x="259" y="186" width="19" height="17" rx="3" fill="none" stroke="#e63946" stroke-width="4.5"/>
+    <rect x="221" y="209" width="68" height="6.5" rx="3" fill="#e63946"/>
+
+    <!-- Green Waves -->
+    <path d="M 50 230 C 130 205, 230 250, 310 215" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+    <path d="M 45 235 C 150 200, 270 255, 335 220 C 275 240, 160 215, 45 235 Z" fill="url(#greenWave2)"/>
+    <path d="M 120 233 C 210 248, 300 220, 338 238 C 290 262, 190 255, 120 233 Z" fill="url(#greenWave1)"/>
+
+    <!-- Brand Typography "ALMARFA" -->
+    <text x="200" y="300" text-anchor="middle" font-family="'Segoe UI', -apple-system, Montserrat, Arial, sans-serif" font-size="54" font-weight="900" fill="#ffffff" letter-spacing="4">ALMARFA</text>
+    
+    <!-- Subtitle "PROPERTY DEVELOPMENT" -->
+    <text x="200" y="325" text-anchor="middle" font-family="'Segoe UI', -apple-system, Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#e63946" letter-spacing="6">PROPERTY DEVELOPMENT</text>
+  </g>
+</svg>
