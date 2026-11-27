@@ -77,9 +77,9 @@ ul {
 }
 
 .container {
-    max-width: 1240px;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 0 24px;
+    padding: 0 20px;
 }
 
 .container-fluid {
@@ -221,17 +221,18 @@ ul {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    padding: 13px 32px;
+    gap: 8px;
+    padding: 12px 28px;
     border-radius: 50px;
     font-weight: 600;
-    font-size: 15px;
+    font-size: 14.5px;
     text-decoration: none;
     transition: var(--transition);
     cursor: pointer;
     border: none;
     outline: none;
     letter-spacing: 0.3px;
+    white-space: nowrap;
 }
 
 .btn-primary {
@@ -298,8 +299,9 @@ ul {
 }
 
 .btn-sm {
-    padding: 8px 20px;
-    font-size: 13px;
+    padding: 9px 20px;
+    font-size: 13.5px;
+    white-space: nowrap;
 }
 
 .btn-lg {
@@ -439,22 +441,26 @@ ul {
     display: flex;
     align-items: center;
     list-style: none;
-    gap: 26px;
+    gap: clamp(8px, 1.3vw, 22px);
+    margin: 0;
+    padding: 0;
 }
 
 .nav-menu > li {
     position: relative;
+    white-space: nowrap;
 }
 
 .nav-menu > li > a {
-    font-size: 14.5px;
+    font-size: 14px;
     font-weight: 600;
     color: var(--primary);
-    padding: 14px 4px;
+    padding: 12px 3px;
     display: inline-flex;
     align-items: center;
-    gap: 5px;
+    gap: 4px;
     position: relative;
+    white-space: nowrap;
     transition: var(--transition);
 }
 
@@ -2100,8 +2106,16 @@ textarea.form-control {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
+@media (max-width: 1200px) {
+    .container { padding: 0 16px; }
+    .nav-menu { gap: 12px; }
+    .nav-menu > li > a { font-size: 13.5px; padding: 12px 2px; }
+    .header-action .btn { padding: 8px 16px; font-size: 13px; }
+    .logo img { height: 48px; }
+    .logo-main-text { font-size: 18px; }
+}
+
 @media (max-width: 1024px) {
-    .container { padding: 0 20px; }
     .hero-content h1 { font-size: 40px; }
     .services-grid,
     .values-grid { grid-template-columns: repeat(2, 1fr); }
@@ -2116,7 +2130,7 @@ textarea.form-control {
     .benefits-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 992px) {
     .top-bar-inner {
         flex-direction: column;
         gap: 8px;

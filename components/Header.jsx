@@ -87,7 +87,7 @@ export default function Header() {
                   href="/services"
                   className={pathname.startsWith('/services') ? 'active' : ''}
                   onClick={(e) => {
-                    if (window.innerWidth <= 768) {
+                    if (window.innerWidth <= 992) {
                       e.preventDefault();
                       setDropdownOpen(!dropdownOpen);
                     } else {
