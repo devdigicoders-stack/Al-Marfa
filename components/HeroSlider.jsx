@@ -40,7 +40,7 @@ const slides = [
     badgeIcon: 'fas fa-handshake',
     title: (
       <>
-        WE DON\'T AIM TO BE THE BIGGEST.<br />
+        WE DON'T AIM TO BE THE BIGGEST.<br />
         <span className="highlight">WE AIM TO BE THE MOST RELIABLE.</span>
       </>
     ),
