@@ -31,10 +31,10 @@ export default function SystemicFMPage() {
       </section>
 
       {/* Systemic FM Architecture Overview */}
-      <section className="section">
+      <section className="section systemic-fm-section">
         <div className="container">
-          <div className="section-header">
-            <span className="section-badge">
+          <div className="section-header text-white">
+            <span className="section-badge badge-white">
               <i className="fas fa-microchip"></i> Integrated Architecture
             </span>
             <h2>

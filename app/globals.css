@@ -1316,8 +1316,29 @@ ul {
 
 .hub-node-card p {
     font-size: 13px;
-    color: rgba(255, 255, 255, 0.75);
+    color: rgba(255, 255, 255, 0.85);
     line-height: 1.6;
+}
+
+/* Light background fallback for hub node cards when placed outside dark section */
+.section:not(.systemic-fm-section) .hub-node-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 20px rgba(11, 37, 89, 0.08);
+}
+
+.section:not(.systemic-fm-section) .hub-node-card:hover {
+    background: var(--white);
+    border-color: var(--primary);
+    box-shadow: 0 12px 30px rgba(11, 37, 89, 0.14);
+}
+
+.section:not(.systemic-fm-section) .hub-node-card h4 {
+    color: var(--primary);
+}
+
+.section:not(.systemic-fm-section) .hub-node-card p {
+    color: var(--text-light);
 }
 
 /* Systemic Workflow Steps (Visibility -> Coordination -> Prediction -> Performance) */
