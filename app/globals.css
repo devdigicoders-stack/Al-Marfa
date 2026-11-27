@@ -2131,15 +2131,6 @@ textarea.form-control {
 }
 
 @media (max-width: 992px) {
-    .top-bar-inner {
-        flex-direction: column;
-        gap: 8px;
-        text-align: center;
-    }
-    .top-bar-left {
-        justify-content: center;
-        gap: 12px;
-    }
     .menu-toggle {
         display: flex;
     }
@@ -2180,16 +2171,9 @@ textarea.form-control {
     .header-action .btn {
         display: none;
     }
-    .hero-content h1 { font-size: 32px; }
-    .hero-content p { font-size: 15px; }
-    .hero-slider, .hero-slider .slide { min-height: 540px; }
-    .hero-stats { margin-top: 20px; padding: 25px 20px; }
-    .stats-grid { grid-template-columns: 1fr; }
-    .stat-item::after { display: none !important; }
     .about-grid,
     .leadership-grid,
     .contact-grid { grid-template-columns: 1fr; gap: 40px; }
-    .about-img-main { height: 320px; }
     .services-grid,
     .values-grid,
     .projects-grid,
@@ -2203,4 +2187,180 @@ textarea.form-control {
     .footer-grid { grid-template-columns: 1fr; }
     .footer-bottom-inner { flex-direction: column; gap: 12px; text-align: center; }
     .contact-form .form-row { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+    /* Compact Top Bar - saves over 100px vertical space */
+    .top-bar {
+        padding: 6px 0;
+        font-size: 11px;
+    }
+    .top-bar-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0;
+    }
+    .top-bar-left {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 6px;
+    }
+    .top-bar-left a {
+        font-size: 11px;
+        gap: 4px;
+        color: rgba(255, 255, 255, 0.9);
+    }
+    .top-bar-left span {
+        display: none !important;
+    }
+    .top-bar-right {
+        display: none !important;
+    }
+
+    /* Hero Section Clean Layout - Zero Overlapping */
+    .hero-slider {
+        min-height: 520px;
+        height: auto;
+    }
+    .hero-slider .slide {
+        min-height: 520px;
+        height: 100%;
+        padding: 40px 0 60px;
+        display: flex;
+        align-items: center;
+    }
+    .hero-content {
+        padding: 30px 0 50px;
+        text-align: center;
+    }
+    .hero-badge {
+        font-size: 11px;
+        padding: 5px 14px;
+        margin-bottom: 14px;
+    }
+    .hero-content h1 {
+        font-size: 24px;
+        line-height: 1.3;
+        margin-bottom: 14px;
+        letter-spacing: -0.3px;
+    }
+    .hero-content p {
+        font-size: 13.5px;
+        line-height: 1.6;
+        margin-bottom: 22px;
+    }
+    .hero-btns {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        max-width: 290px;
+        margin: 0 auto 30px;
+    }
+    .hero-btns .btn {
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 13.5px;
+    }
+    .hero-nav {
+        display: none !important;
+    }
+    .hero-dots {
+        bottom: 16px;
+        z-index: 15;
+    }
+
+    /* Stats Section */
+    .hero-stats {
+        margin-top: 15px;
+        padding: 20px 15px;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .stat-item::after {
+        display: none !important;
+    }
+    .stat-number-wrapper {
+        font-size: 34px;
+    }
+
+    /* About Section Image & Badge Clean Flow */
+    .about-image-wrap {
+        margin-bottom: 35px;
+        position: relative;
+    }
+    .about-img-main {
+        height: 250px;
+        width: 100%;
+        object-fit: cover;
+        border-radius: var(--radius);
+    }
+    .about-experience-badge {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        margin: -24px auto 0;
+        max-width: 280px;
+        padding: 12px 18px;
+        gap: 12px;
+        justify-content: center;
+        box-shadow: 0 10px 25px rgba(11, 37, 89, 0.2);
+    }
+    .about-experience-badge .badge-icon {
+        font-size: 24px;
+    }
+    .about-experience-badge .badge-text h4 {
+        font-size: 16px;
+    }
+    .about-experience-badge .badge-text p {
+        font-size: 11px;
+    }
+    .about-content {
+        margin-top: 15px;
+    }
+    .about-identity-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .about-content .btn {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    /* Systemic FM Section Mobile Sizing */
+    .systemic-fm-section {
+        padding: 60px 0 85px;
+    }
+    .systemic-fm-section .btn-lg {
+        width: 100%;
+        padding: 13px 20px;
+        font-size: 13.5px;
+        white-space: normal;
+        line-height: 1.4;
+    }
+    .hub-center {
+        width: 170px;
+        height: 170px;
+    }
+    .hub-center .hub-title {
+        font-size: 15px;
+    }
+
+    /* Floating Actions Sizing */
+    .floating-actions {
+        bottom: 18px;
+        right: 14px;
+        gap: 8px;
+    }
+    .floating-btn {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
 }
