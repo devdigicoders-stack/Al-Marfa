@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 380" width="100%" height="100%">
+  <!-- Al Marfa Logo Vector Representation -->
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b2559"/>
+      <stop offset="100%" stop-color="#143775"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c1272d"/>
+      <stop offset="100%" stop-color="#db343a"/>
+    </linearGradient>
+    <linearGradient id="greenWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#76b83f"/>
+      <stop offset="100%" stop-color="#55962b"/>
+    </linearGradient>
+    <linearGradient id="greenWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8fd452"/>
+      <stop offset="100%" stop-color="#6ba63c"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(10, 15)">
+    <!-- Left House (Blue) -->
+    <!-- Left Pillar -->
+    <rect x="85" y="115" width="11" height="110" fill="#0b2559" rx="2" />
+    
+    <!-- Blue Roof -->
+    <path d="M 68 128 L 140 60 L 212 128" fill="none" stroke="#0b2559" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Blue House Arched Window Frame -->
+    <path d="M 112 188 L 112 125 A 28 28 0 0 1 168 125 L 168 188 Z" fill="none" stroke="#0b2559" stroke-width="6.5"/>
+    <!-- Window Inner Arch Accent -->
+    <path d="M 118 126 A 22 22 0 0 1 162 126" fill="none" stroke="#0b2559" stroke-width="3"/>
+    <!-- Window Panes (4 Rectangles) -->
+    <rect x="117" y="138" width="19" height="20" rx="3" fill="none" stroke="#0b2559" stroke-width="4.5"/>
+    <rect x="144" y="138" width="19" height="20" rx="3" fill="none" stroke="#0b2559" stroke-width="4.5"/>
+    <rect x="117" y="164" width="19" height="20" rx="3" fill="none" stroke="#0b2559" stroke-width="4.5"/>
+    <rect x="144" y="164" width="19" height="20" rx="3" fill="none" stroke="#0b2559" stroke-width="4.5"/>
+    <!-- Window Sill Base -->
+    <rect x="106" y="191" width="68" height="6.5" rx="3" fill="#0b2559"/>
+
+    <!-- Right House (Red) -->
+    <!-- Red Roof -->
+    <path d="M 180 148 L 255 85 L 330 148" fill="none" stroke="#c1272d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Right Pillar -->
+    <rect x="314" y="135" width="10" height="98" fill="#c1272d" rx="2" />
+
+    <!-- Red House Arched Door/Window Frame -->
+    <path d="M 227 206 L 227 150 A 28 28 0 0 1 283 150 L 283 206 Z" fill="none" stroke="#c1272d" stroke-width="6.5"/>
+    <!-- Door Inner Arch Accent -->
+    <path d="M 233 151 A 22 22 0 0 1 277 151" fill="none" stroke="#c1272d" stroke-width="3"/>
+    <!-- Door Panes (4 Rectangles) -->
+    <rect x="232" y="163" width="19" height="17" rx="3" fill="none" stroke="#c1272d" stroke-width="4.5"/>
+    <rect x="259" y="163" width="19" height="17" rx="3" fill="none" stroke="#c1272d" stroke-width="4.5"/>
+    <rect x="232" y="186" width="19" height="17" rx="3" fill="none" stroke="#c1272d" stroke-width="4.5"/>
+    <rect x="259" y="186" width="19" height="17" rx="3" fill="none" stroke="#c1272d" stroke-width="4.5"/>
+    <!-- Door Base -->
+    <rect x="221" y="209" width="68" height="6.5" rx="3" fill="#c1272d"/>
+
+    <!-- Dynamic Flowing Green Waves / Hills Underneath -->
+    <!-- Subtle top curve accent -->
+    <path d="M 50 230 C 130 205, 230 250, 310 215" fill="none" stroke="#94a3b8" stroke-width="2" opacity="0.6"/>
+    <!-- Upper Green Swoosh -->
+    <path d="M 45 235 C 150 200, 270 255, 335 220 C 275 240, 160 215, 45 235 Z" fill="url(#greenWave2)"/>
+    <!-- Lower Main Green Swoosh -->
+    <path d="M 120 233 C 210 248, 300 220, 338 238 C 290 262, 190 255, 120 233 Z" fill="url(#greenWave1)"/>
+
+    <!-- Brand Typography "ALMARFA" -->
+    <text x="200" y="300" text-anchor="middle" font-family="'Segoe UI', -apple-system, Montserrat, Arial, sans-serif" font-size="54" font-weight="900" fill="#0b2559" letter-spacing="4">ALMARFA</text>
+    
+    <!-- Subtitle "PROPERTY DEVELOPMENT" -->
+    <text x="200" y="325" text-anchor="middle" font-family="'Segoe UI', -apple-system, Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#c1272d" letter-spacing="6">PROPERTY DEVELOPMENT</text>
+  </g>
+</svg>
